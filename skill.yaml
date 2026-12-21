@@ -1,0 +1,12 @@
+name: olf_clip_gaming
+title: OLF Clip Gaming
+version: 1.0.0
+pillar: GAMING
+description: "Skill clipping khusus gaming/stream: highlight momen, reaction, zoom cepat, dan SFX terkendali."
+entry: skill.md
+templates: templates/
+workflow: workflow/workflow.md
+parameters: references/parameters.json
+research: references/research.md
+owner: xliamvr - Olympus Forge
+license: MIT

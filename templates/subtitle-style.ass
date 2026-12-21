@@ -1,0 +1,17 @@
+[Script Info]
+Title: OLF Kinetic Captions 1080x1920
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,64,&H00FFFFFF,&H0000D7FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
+Style: Hook,Arial,72,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,8,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Hook,,0,0,0,,HOOK MAKSIMAL TUJUH KATA
+Dialogue: 0,0:00:00.00,0:00:01.20,Caption,,0,0,0,,CONTOH {\c&H00D7FF&}KATA{\c&HFFFFFF&} TERUCAP

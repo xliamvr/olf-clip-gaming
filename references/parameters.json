@@ -1,0 +1,47 @@
+{
+  "repo": "olf-clip-gaming",
+  "skill": "olf_clip_gaming",
+  "pillar": "GAMING",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": "source_or_30",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "loudness_lufs": -14,
+    "true_peak_dbtp": -1.5,
+    "faststart": true
+  },
+  "safe_zone": {
+    "top_pct": 14,
+    "bottom_pct": 22,
+    "side_px": 60
+  },
+  "hook_banner_max_words": 7,
+  "duration_s": [
+    15,
+    45
+  ],
+  "layout": [
+    "stack",
+    "crop",
+    "blur"
+  ],
+  "zoom_pct": [
+    120,
+    150
+  ],
+  "freeze_s": [
+    0.3,
+    0.8
+  ],
+  "caption_words_per_group": 3,
+  "sfx": "payoff_only",
+  "signals": [
+    "volume",
+    "chat_density",
+    "heatmap",
+    "comments"
+  ]
+}
