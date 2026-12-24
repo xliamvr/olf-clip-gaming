@@ -134,3 +134,15 @@ Dari audit file referensi TikTok gaming 72 detik (576x1024, 30fps):
   reveal terakhir, jangan gantung sebelum hasil terlihat.
 - Replikasi: cut per fase game, stack 50/50, reaction zoom 120-150%
   sesaat, hook teks zona aman, caption hanya ucapan, loudnorm -14.
+
+## Katalog SFX gaming/gacha (cari yang sama di Google)
+SFX di video referensi dicari padanannya, jangan asal sintesis:
+- Anime Wow (MyInstants) untuk reaction kaget/payoff gacha.
+- Vine Boom, Bruh, Ding untuk punchline/fail/benar.
+- Whoosh, riser, pop, click, thud dari Pixabay/Mixkit (lisensi
+  komersial, cek per file, simpan bukti, jangan bundel standalone).
+- MyInstants banyak berhak cipta/meme: katalog nama + kata kunci
+  saja di skill, file tidak dibundel ke repo publik; pakai hanya
+  yang haknya jelas atau buat ulang.
+- Volume di bawah suara/game, tidak bunyi tiap kata, loudness
+  akhir -14 LUFS jangan ikut kerasnya referensi.
