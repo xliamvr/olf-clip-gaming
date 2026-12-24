@@ -146,3 +146,23 @@ SFX di video referensi dicari padanannya, jangan asal sintesis:
   yang haknya jelas atau buat ulang.
 - Volume di bawah suara/game, tidak bunyi tiap kata, loudness
   akhir -14 LUFS jangan ikut kerasnya referensi.
+
+## Audit forensic VT @rayendum — temuan terbukti (2026-12-24)
+Laporan lengkap: audit-vt-rayendum.md (frame 1fps, scene detection,
+loudness per segmen, waveform/spektrogram).
+- [TERLIHAT] Pembuka blur lalu menajam ±1,5 dtk, teks hook sudah
+  terbaca frame pertama di tepi atas panel gameplay. OLF: opening
+  simple/blur-menajam singkat boleh, hook tetap terbaca seketika.
+- [TERLIHAT] Siklus retensi berulang: menu/taruhan -> animasi ->
+  reveal -> reaction, eskalasi gestur tiap siklus. Cut per fase,
+  jangan potong animasi di tengah ketegangan.
+- [TERLIHAT] Jump/punch-in skala facecam sesaat saat reaction
+  puncak (±25 dan ±42 dtk), lalu kembali stack 50/50.
+- [TERLIHAT] Overlay komentar penonton sesaat di panel gameplay
+  boleh sebagai penanda konteks, jangan menimpa HUD penting.
+- [TERLIHAT] Audio padat tanpa jeda senyap berarti, loudness
+  -7,58 LUFS TP +0,47 dBTP clipping: jangan ditiru, tetap -14 LUFS.
+- [ESTIMASI] SFX/musik/ducking per bunyi TIDAK TERIDENTIFIKASI dari
+  stem gabungan; pakai katalog SFX hak jelas, jangan klaim persis.
+- [TERLIHAT] Ending berhenti sesudah reveal terakhir tanpa kartu
+  penutup; OLF tetap closing glitch/pudar + SFX, ending tuntas.
