@@ -169,3 +169,16 @@ loudness per segmen, waveform/spektrogram).
 - Thumbnail wajib diterapkan: frame terbaik muka + gameplay +
   judul jelas, jadikan frame pertama video. Thumbnail tidak boleh
   cover hitam doang.
+
+## Caption, watermark, subtitle, HD (Liam)
+- Caption harus nyambung dengan video: isi, timing, dan momennya
+  sesuai yang terjadi/diucapkan, jangan asal tempel.
+- Watermark hanya bila campaign menyuruh menempel watermark.
+  Simpan paling bawah, sesuaikan ukuran/opasitas/posisi supaya
+  tidak menghalangi gameplay ataupun orangnya, tidak menimpa
+  sana-sini, dan tidak membuat video menjadi jelek.
+- Subtitle juga jangan sampai menghalangi: posisi/ukuran
+  disesuaikan dengan layout, jangan menutup muka, gameplay
+  penting, HUD, atau payoff.
+- Patokan video selalu HD dan jernih: sumber HD minimal 1080p
+  bila tersedia, output 1080x1920 tajam, jangan buram/pecah.
