@@ -182,3 +182,7 @@ loudness per segmen, waveform/spektrogram).
   penting, HUD, atau payoff.
 - Patokan video selalu HD dan jernih: sumber HD minimal 1080p
   bila tersedia, output 1080x1920 tajam, jangan buram/pecah.
+- Patokan contoh gaming v2 Liam: konteks jelas, judul jelas,
+  bahasan jelas dari awal. Penonton langsung paham ini bahas apa,
+  judul/hook menyebut bahasannya, alur tidak lompat. Contoh
+  campuran skill lain ditolak, jangan dipakai.
