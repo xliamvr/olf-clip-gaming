@@ -106,3 +106,31 @@ Jangan mengarang aturan campaign; tanya saya bila brief tidak menyebutnya.
 - Satu pertanyaan komentar tersemat yang mengundang balasan.
 - Skor momen + alasan satu baris + sinyal apa saja yang tersedia.
 - Laporan jujur: aproksimasi apa yang dibuat (mis. timing kata dari SRT).
+
+## Upgrade audit referensi gacha/reaction (2026-12-24)
+Dari audit file referensi TikTok gaming 72 detik (576x1024, 30fps):
+- [TERLIHAT] Layout stack konsisten: facecam panel atas ±50% frame,
+  gameplay panel bawah ±50%, seamless tanpa band; muka tengah panel,
+  badan terlihat, latar ruangan terkendali. Panel tidak ditukar posisi.
+- [TERLIHAT] Hook teks kecil di panel gameplay detik awal, bukan banner
+  besar; taruhan momen dibaca dari HUD/mata uang game di panel bawah.
+  Untuk OLF: hook tetap maksimal 7 kata dan terbaca 2 detik, jangan
+  sekecil referensi bila menimpa HUD.
+- [TERLIHAT] Tidak ada caption ucapan; emosi dibawa reaction wajah dan
+  gestur. Caption OLF tetap wajib bila ucapan penting, jangan timpa HUD.
+- [TERLIHAT] Pacing mengikuti animasi game (pull/reveal) diselingi
+  reaction; cut keras antar fase, tanpa transisi dekoratif di tengah
+  ketegangan. Transisi hanya saat fase/topik berubah.
+- [TERLIHAT] Zoom reaction sesekali ke wajah saat puncak emosi, lalu
+  kembali ke stack; gameplay payoff tidak ditutup wajah.
+- [TERLIHAT] Warna gameplay apa adanya, facecam natural; jangan grading
+  yang mengubah makna rarity/HP/indikator.
+- [TERLIHAT] Loudness referensi -7,58 LUFS, true peak +0,47 dBTP:
+  terlalu keras dan clipping. OLF tetap -14 LUFS, TP <= -1,5 dBTP.
+- [ESTIMASI] SFX/musik tidak dipisah dari audio game/voice pada audit
+  ini: TIDAK TERIDENTIFIKASI per bunyi. Jangan klaim SFX persis.
+- Struktur retensi: hook taruhan -> pull pertama -> reaction ->
+  eskalasi pull berikutnya -> payoff/reaction puncak -> akhir di
+  reveal terakhir, jangan gantung sebelum hasil terlihat.
+- Replikasi: cut per fase game, stack 50/50, reaction zoom 120-150%
+  sesaat, hook teks zona aman, caption hanya ucapan, loudnorm -14.
