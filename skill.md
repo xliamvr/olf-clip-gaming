@@ -166,3 +166,6 @@ loudness per segmen, waveform/spektrogram).
   stem gabungan; pakai katalog SFX hak jelas, jangan klaim persis.
 - [TERLIHAT] Ending berhenti sesudah reveal terakhir tanpa kartu
   penutup; OLF tetap closing glitch/pudar + SFX, ending tuntas.
+- Thumbnail wajib diterapkan: frame terbaik muka + gameplay +
+  judul jelas, jadikan frame pertama video. Thumbnail tidak boleh
+  cover hitam doang.
