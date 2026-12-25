@@ -153,6 +153,40 @@ SFX di video referensi dicari padanannya, jangan asal sintesis:
 - Volume di bawah suara/game, tidak bunyi tiap kata, loudness
   akhir -14 LUFS jangan ikut kerasnya referensi.
 
+### Katalog SFX — padanan berlisensi (riset 2026-12-25, acc Liam)
+Volume awal = gain terhadap dialog (0 dB setara dialog), sesuaikan
+per render. File Mixkit/Pixabay jangan dibundel ke repo (lisensi
+melarang redistribusi standalone); unduh dari halaman sumber per
+render, simpan link + nama file sebagai bukti lisensi. Freesound
+CC0 boleh dibundel dengan kredit provenance. Mixkit: pakai yang
+berlabel Free, yang Restricted hanya personal jangan dipakai.
+
+| Momen | SFX | Sumber | Lisensi | Vol awal |
+|---|---|---|---|---|
+| Whoosh zoom/cut fase | Fast small sweep transition (item 166) | Mixkit https://mixkit.co/free-sound-effects/transition/ | Mixkit SFX Free | -14 dB |
+| Whoosh alternatif | Simple Whoosh — DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-simple-whoosh-382724/ | Pixabay Content | -14 dB |
+| Whoosh reaction besar | Air woosh (item 1489) | Mixkit https://mixkit.co/free-sound-effects/whoosh/ | Mixkit SFX Free | -12 dB |
+| Pop teks/hook | Long pop (item 2358) | Mixkit https://mixkit.co/free-sound-effects/thud/ | Mixkit SFX Free | -16 dB |
+| Pop kartun | Cartoon Pop — Qvantor | https://freesound.org/people/Qvantor/packs/46823/ | CC0 | -16 dB |
+| Jatuh + mendarat | Cartoon Fall and Thud — Qvantor | https://freesound.org/people/Qvantor/sounds/882285/ | CC0 | -10 dB |
+| Jatuh (whistle) | Slide Whistle Down — Qvantor | https://freesound.org/people/Qvantor/sounds/882281/ | CC0 | -12 dB |
+| Thud mendarat realistis | Heavy fall into mud / Body impact falling into the sand | Mixkit https://mixkit.co/free-sound-effects/falling/ | Mixkit SFX Free | -10 dB |
+| Boing kaget/lucu | Cartoon Boing — reelworldstudio | https://freesound.org/people/reelworldstudio/sounds/161122/ | CC0 | -12 dB |
+| Punchline/fail (padanan Vine Boom) | Futuristic bass hit (item 2303, trim ±1 dtk) | Mixkit https://mixkit.co/free-sound-effects/cinematic/ | Mixkit SFX Free | -8 dB |
+| Boom payoff | Big cinematic impact (item 788, trim) | Mixkit https://mixkit.co/free-sound-effects/cinematic/ | Mixkit SFX Free | -8 dB |
+| Ding benar/dapat lokasi | Achievement bell (item 600) | Mixkit https://mixkit.co/free-sound-effects/bell/ | Mixkit SFX Free | -14 dB |
+| Riser sebelum payoff | Cinematic trailer riser (item 790) | Mixkit https://mixkit.co/free-sound-effects/cinematic/ | Mixkit SFX Free | -16 dB ducking |
+| Glitch closing | Glitch static (item 1457) | Mixkit https://mixkit.co/free-sound-effects/cinematic/ | Mixkit SFX Free | -12 dB |
+| Glitch closing alternatif | Glitch sfx — Kave_msri | https://pixabay.com/sound-effects/film-special-effects-glitch-sfx-312910/ | Pixabay Content | -12 dB |
+| Reaction lucu (padanan Anime Wow) | Funny Giggling / Happy child laughing | Mixkit https://mixkit.co/free-sound-effects/ | Mixkit SFX Free | -14 dB |
+| Wow/cheer payoff | Small group cheer and applause (item 518, trim) | Mixkit https://mixkit.co/free-sound-effects/ | Mixkit SFX Free | -16 dB |
+| Perut lapar/mau makan | Growling stomach — Breviceps | https://freesound.org/people/Breviceps/sounds/447911/ | CC0 | -12 dB |
+
+Penerapan clip12 Efkahfajar: Cartoon Fall and Thud di frame jatuh;
+Growling stomach sesudah "mana ibunya aku mau makan"; Achievement
+bell di momen dapat lokasi; Fast small sweep di zoom reaction;
+Glitch static di closing. Satu keluarga bunyi konsisten antarclip.
+
 ## Audit forensic VT @rayendum — temuan terbukti (2026-12-24)
 Laporan lengkap: audit-vt-rayendum.md (frame 1fps, scene detection,
 loudness per segmen, waveform/spektrogram).
