@@ -20,3 +20,6 @@
 - [ ] QC HEPHAESTUS sudah memberi komentar + menyatakan lolos;
       ORPHEUS sudah memperbaiki semua komentar. Belum lolos =
       DILARANG upload (sistem Liam 2026-12-25).
+- [ ] Caption/judul/komentar tanpa garis tengah panjang (em dash)
+      dan tanpa tanda hubung ganda (--); bahasa manusia natural,
+      tidak kaku, tidak terasa template AI.

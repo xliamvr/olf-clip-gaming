@@ -244,3 +244,11 @@ loudness per segmen, waveform/spektrogram).
   menyatakan lolos. Dilarang upload sebelum QC HEPHAESTUS, termasuk
   mengejar target jumlah video; jadwal geser lebih baik daripada
   upload cacat. Pengecualian hanya perintah langsung Liam.
+
+## Bahasa caption natural (Liam, 2026-12-25)
+- Caption, judul, komentar tersemat, dan teks posting DILARANG memakai
+  garis tengah panjang (em dash) atau tanda hubung ganda (--), karena
+  kelihatan banget AI-nya. Ganti koma, titik, atau susun ulang kalimat.
+- Bahasa manusia natural: kalimat pendek, kata sehari-hari penonton
+  Indonesia, jangan kaku/formal, jangan pola template AI. Baca keras
+  sebelum kirim QC; kalau terdengar seperti tulisan AI, tulis ulang.
