@@ -118,6 +118,13 @@ Dari audit file referensi TikTok gaming 72 detik (576x1024, 30fps):
 - [TERLIHAT] Layout stack konsisten: facecam panel atas ±50% frame,
   gameplay panel bawah ±50%, seamless tanpa band; muka tengah panel,
   badan terlihat, latar ruangan terkendali. Panel tidak ditukar posisi.
+- [WAJIB OLF, koreksi Liam 2026-12-25] Dilarang band hitam/letterbox/
+  pillarbox/strip blur di atas, tengah, atau bawah frame. Tiap panel
+  wajib crop+scale memenuhi areanya persis (facecam 1080x960, gameplay
+  1080x960 pada stack 50/50) tanpa gepeng; sumber 16:9 tidak ditempel
+  utuh dengan sisa hitam. Bila crop mengancam wajah/HUD penting, geser
+  titik crop/zoom panel itu, bukan menambah band. Ada band hitam =
+  QA GAGAL, render ulang sebelum upload.
 - [TERLIHAT] Hook teks kecil di panel gameplay detik awal, bukan banner
   besar; taruhan momen dibaca dari HUD/mata uang game di panel bawah.
   Untuk OLF: hook tetap maksimal 7 kata dan terbaca 2 detik, jangan

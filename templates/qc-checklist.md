@@ -9,6 +9,9 @@
 - [ ] Teks bebas zona UI platform (14% atas, 20-25% bawah).
 - [ ] Loudness sekitar -14 LUFS, tidak clipping, SFX di bawah suara utama.
 - [ ] Resolusi 1080x1920, audio ada, tidak ada frame hitam.
+- [ ] TIDAK ADA band hitam/letterbox/pillarbox/strip blur di atas,
+      tengah, atau bawah; panel facecam+gameplay memenuhi frame
+      seamless tanpa gepeng. Ada band = QA gagal, render ulang.
 - [ ] Kredit, hashtag, watermark, disclosure persis aturan brief.
 - [ ] HUD, minimap, skor, dan killfeed tetap terbaca.
 - [ ] Zoom tidak menyembunyikan hasil aksi.
