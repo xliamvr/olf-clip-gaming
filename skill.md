@@ -57,6 +57,12 @@ Banner hook maksimal 7 kata, terbaca dalam 2 detik pertama, dan wajib
 dibayar oleh isi klip. Frame pertama sudah terlihat seperti klip jadi
 (ia menjadi cover/autoplay frame).
 
+Posisi hook terkunci (keputusan Liam, 2026-12-25, opsi B): di tepi atas
+panel gameplay pada stack 50/50, style Hook di
+`templates/subtitle-style.ass` Alignment 8 dengan MarginV 990 pada kanvas
+1080x1920 (batas panel 960 + offset 30). Hook tidak boleh jatuh di panel
+facecam/menimpa wajah; MarginV 300 lama sudah diganti dan tidak dipakai lagi.
+
 ## Edit dan reframe
 
 - Layout default stack: facecam di atas, gameplay full-width di bawah agar

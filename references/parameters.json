@@ -19,6 +19,8 @@
     "side_px": 60
   },
   "hook_banner_max_words": 7,
+  "hook_position": "gameplay_panel_top_edge",
+  "hook_margin_v": 990,
   "duration_s": [
     15,
     45
