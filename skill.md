@@ -233,3 +233,14 @@ loudness per segmen, waveform/spektrogram).
   bahasan jelas dari awal. Penonton langsung paham ini bahas apa,
   judul/hook menyebut bahasannya, alur tidak lompat. Contoh
   campuran skill lain ditolak, jangan dipakai.
+
+## Sistem QC dua divisi (Liam, 2026-12-25)
+- ORPHEUS: edit/render clip gaming sampai jadi + paket posting.
+- HEPHAESTUS: QC independen — buka file, cek frame visual + metadata,
+  komentari kekurangan per butir (layout/band hitam, hook, caption,
+  subtitle, watermark, HD, SFX, loudness, cover, brief).
+- ORPHEUS memperbaiki semua komentar QC, kirim ulang hasil perbaikan.
+- Upload HANYA sesudah HEPHAESTUS memberi saran/komentar QC dan
+  menyatakan lolos. Dilarang upload sebelum QC HEPHAESTUS, termasuk
+  mengejar target jumlah video; jadwal geser lebih baik daripada
+  upload cacat. Pengecualian hanya perintah langsung Liam.

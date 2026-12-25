@@ -17,3 +17,6 @@
 - [ ] Zoom tidak menyembunyikan hasil aksi.
 - [ ] SFX tidak menutupi callout dan tidak lebih keras dari payoff.
 - [ ] Cover + judul + caption + komentar tersemat siap posting.
+- [ ] QC HEPHAESTUS sudah memberi komentar + menyatakan lolos;
+      ORPHEUS sudah memperbaiki semua komentar. Belum lolos =
+      DILARANG upload (sistem Liam 2026-12-25).
